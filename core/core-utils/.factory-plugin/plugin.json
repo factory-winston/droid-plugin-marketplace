@@ -1,0 +1,11 @@
+{
+  "name": "core-utils",
+  "description": "General-purpose utilities",
+  "version": "1.0.0",
+  "author": {
+    "name": "factory-winston"
+  },
+  "keywords": [
+    "core"
+  ]
+}

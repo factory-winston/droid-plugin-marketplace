@@ -1,0 +1,45 @@
+{
+  "name": "category-plugins",
+  "description": "Sample Droid plugin marketplace organized by category",
+  "owner": {
+    "name": "factory-winston"
+  },
+  "plugins": [
+    {
+      "name": "core-basics",
+      "description": "Basic shared helpers (core)",
+      "source": "./core/core-basics",
+      "category": "core"
+    },
+    {
+      "name": "core-utils",
+      "description": "General-purpose utilities (core)",
+      "source": "./core/core-utils",
+      "category": "core"
+    },
+    {
+      "name": "audit-review",
+      "description": "Review workflows (audit)",
+      "source": "./audit/audit-review",
+      "category": "audit"
+    },
+    {
+      "name": "audit-evidence",
+      "description": "Evidence collection workflows (audit)",
+      "source": "./audit/audit-evidence",
+      "category": "audit"
+    },
+    {
+      "name": "finance-reports",
+      "description": "Reporting workflows (finance)",
+      "source": "./finance/finance-reports",
+      "category": "finance"
+    },
+    {
+      "name": "finance-forecast",
+      "description": "Forecasting workflows (finance)",
+      "source": "./finance/finance-forecast",
+      "category": "finance"
+    }
+  ]
+}

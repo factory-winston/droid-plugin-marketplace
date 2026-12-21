@@ -1,0 +1,11 @@
+{
+  "name": "audit-review",
+  "description": "Review workflows",
+  "version": "1.0.0",
+  "author": {
+    "name": "factory-winston"
+  },
+  "keywords": [
+    "audit"
+  ]
+}

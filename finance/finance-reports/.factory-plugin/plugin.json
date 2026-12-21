@@ -1,0 +1,11 @@
+{
+  "name": "finance-reports",
+  "description": "Reporting workflows",
+  "version": "1.0.0",
+  "author": {
+    "name": "factory-winston"
+  },
+  "keywords": [
+    "finance"
+  ]
+}
